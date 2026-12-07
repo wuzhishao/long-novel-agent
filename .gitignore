@@ -1,0 +1,24 @@
+# 本地素材、原始图片与中间 OCR 数据
+material-analysis/
+.acl-recovery/
+
+# 本项目生成脚本与本地催更姬维护资料
+.build/
+AGENTS.md
+.dsh/PROJECT-SKILLS.md
+
+# 催更姬原有技能的本地副本（不是本次新增成品）
+.dsh/skills/cuigengji-project/
+.dsh/skills/cuigengji-plan/
+.dsh/skills/cuigengji-write/
+.dsh/skills/cuigengji-revise/
+.dsh/skills/cuigengji-memory/
+.dsh/skills/cuigengji-variables/
+.dsh/skills/cuigengji-maintenance/
+
+# 临时文件与编辑器垃圾
+*.tmp
+*.temp
+~$*
+Thumbs.db
+Desktop.ini
