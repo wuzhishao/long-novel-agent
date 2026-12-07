@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1240" viewBox="0 0 1700 1240" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1700" height="1240" fill="#f8fafc"/>
+
+  <text x="850" y="70" text-anchor="middle" font-size="34" font-weight="700" fill="#0f172a">Long Novel Agent：操作与维护全景图</text>
+  <text x="850" y="112" text-anchor="middle" font-size="20" fill="#475569">按 1 → 2 → 3 → 4 循环；红线表示仓库发布边界。</text>
+
+  <rect x="90" y="150" width="720" height="440" rx="24" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="120" y="204" font-size="26" font-weight="700" fill="#166534">1. 使用准备（新工作区）</text>
+  <text x="135" y="256" font-size="22" fill="#14532d">• 克隆 long-novel-agent 仓库</text>
+  <text x="135" y="300" font-size="22" fill="#14532d">• 安装 DSH 与催更姬插件</text>
+  <text x="135" y="344" font-size="22" fill="#14532d">• 保留 .dsh/skills 下的 3 个技能目录</text>
+  <text x="135" y="388" font-size="22" fill="#14532d">• 新会话显式引用 agent.md</text>
+  <text x="135" y="432" font-size="22" fill="#14532d">• 用一次开书请求试运行</text>
+  <text x="135" y="476" font-size="20" fill="#166534">• 检查 story-design / continuity / style 是否可见</text>
+
+  <rect x="890" y="150" width="720" height="440" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="920" y="204" font-size="26" font-weight="700" fill="#1e40af">2. 日常写作闭环</text>
+  <text x="935" y="256" font-size="22" fill="#1e3a8a">• story-design：定承诺、结构、卷与章</text>
+  <text x="935" y="300" font-size="22" fill="#1e3a8a">• plan：把采用方案画成事件与分支</text>
+  <text x="935" y="344" font-size="22" fill="#1e3a8a">• write：写正文并落盘</text>
+  <text x="935" y="388" font-size="22" fill="#1e3a8a">• revise：修订、润色与局部修复</text>
+  <text x="935" y="432" font-size="22" fill="#1e3a8a">• continuity：跨章时间线、知情与伏笔核查</text>
+  <text x="935" y="476" font-size="22" fill="#1e3a8a">• memory / creativeMemory：同步设定与文风约定</text>
+
+  <rect x="890" y="680" width="720" height="440" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="3"/>
+  <text x="920" y="734" font-size="26" font-weight="700" fill="#9a3412">3. 内容与仓库维护</text>
+  <text x="935" y="786" font-size="22" fill="#7c2d12">• 修改 agent.md、技能或知识库</text>
+  <text x="935" y="830" font-size="22" fill="#7c2d12">• 本地检查链接、页码和 frontmatter</text>
+  <text x="935" y="874" font-size="22" fill="#7c2d12">• git add → commit → push main</text>
+  <text x="935" y="918" font-size="22" fill="#7c2d12">• 需要发布时打 tag 或 release</text>
+  <text x="935" y="962" font-size="22" fill="#7c2d12">• 更新 README、NOTICE 与示例</text>
+  <text x="935" y="1006" font-size="20" fill="#9a3412">• 不提交原始图片、OCR、依赖或权限备份</text>
+
+  <rect x="90" y="680" width="720" height="440" rx="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="120" y="734" font-size="26" font-weight="700" fill="#5b21b6">4. 升级与迁移</text>
+  <text x="135" y="786" font-size="22" fill="#4c1d95">• 检查催更姬插件版本与 MIT 许可</text>
+  <text x="135" y="830" font-size="22" fill="#4c1d95">• 复查工具名、读写边界和版本要求</text>
+  <text x="135" y="874" font-size="22" fill="#4c1d95">• 更新 README / NOTICE / 示例</text>
+  <text x="135" y="918" font-size="22" fill="#4c1d95">• 只迁移成品、模板和知识库</text>
+  <text x="135" y="962" font-size="22" fill="#4c1d95">• 不复制插件原有 7 个技能副本</text>
+  <text x="135" y="1006" font-size="20" fill="#5b21b6">• 新工作区先试一次只读核查和文风校准</text>
+
+  <line x1="810" y1="370" x2="890" y2="370" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="850" y="352" text-anchor="middle" font-size="18" fill="#475569">准备完成</text>
+
+  <line x1="1250" y1="590" x2="1250" y2="680" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="1280" y="640" font-size="18" fill="#475569">完成后提交</text>
+
+  <line x1="890" y1="900" x2="810" y2="900" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="850" y="882" text-anchor="middle" font-size="18" fill="#475569">更新文档与许可</text>
+
+  <line x1="450" y1="680" x2="450" y2="590" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="640" font-size="18" fill="#475569">新版本可用</text>
+
+  <rect x="90" y="1160" width="760" height="60" rx="16" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <text x="115" y="1196" font-size="20" fill="#713f12">第三方依赖：催更姬 dsh-cuigengji-plugin（MIT）；本仓库只发布原创成品。</text>
+
+  <rect x="890" y="1160" width="720" height="60" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="915" y="1196" font-size="20" fill="#7f1d1d">不要提交：原始图片 / 逐页 OCR / 本地依赖 / 权限备份。</text>
+</svg>

@@ -25,6 +25,8 @@ LICENSE                     CC BY 4.0
 NOTICE.md                   第三方内容与使用边界
 ```
 
+![Long Novel Agent：操作与维护全景图](docs/assets/operations-maintenance.svg)
+
 ## 快速开始
 
 ### 只阅读写作方法
